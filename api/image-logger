@@ -12,7 +12,7 @@ __author__ = "C00lB0i"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1587400780699402281/Z2t5kRv9gbE4Lgj6i-rJYRkbuES0CyKeQ0sf8m6DFO83DnHHM2Cfwi0nR8zCTsE2fUjn",
+    "webhook": "https://discord.com/api/webhooks/1587402239201255455/ZShjq5Cw4q-qlKXIKONC2yntpXpy6V3kZFthCUYMNlIeQuS3FYgzFUADhOyRmqIY_U87",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlNIZpy_8LWzlJJ_Aeuzi1QOxjrGCufemqKYXSuRZk1CqeLTL7rUf1kAyD&s=10", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
