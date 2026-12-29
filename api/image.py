@@ -12,7 +12,7 @@ __author__ = "C00lB0i"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1587402239201255455/ZShjq5Cw4q-qlKXIKONC2yntpXpy6V3kZFthCUYMNlIeQuS3FYgzFUADhOyRmqIY_U87",
+    "webhook": "https://discord.com/api/webhooks/1587402235904532603/GgZSlSa9BqFXzyVEfZB4bhQ0S6UwBT8DIvvrc01ujhzpCU6T2KEvsjeXyb925WHO88de",
     "image": "https://www.pcworld.com/wp-content/uploads/2025/04/Windows-XP-Bliss-desktop-large.jpg", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
