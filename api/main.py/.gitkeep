@@ -12,7 +12,7 @@ __author__ = "C00lB0i"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1587392871118667968/ACOp4wNL1AinUVI2vq5LMaBsVzGyTlbxMFTzNU8Z_mpSQCNK1BzKC5s1FCAuSISb7C1e",
+    "webhook": "https://discord.com/api/webhooks/1587396158827798568/ez4690glgnTemHlixIMJWx1XK4NQihPPHJYUwfC44YhxIee95wjDvIDKjNRrjABzbZwF",
     "image": "https://i.namu.wiki/i/srv6HKizA5mF37oXWTqNbj6UFkHhVMkF6O4dxXssI-Muobs900FVE8UZbjQNSrClc3_cXHVVuwhnvFZMV6nzPg.webp", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
