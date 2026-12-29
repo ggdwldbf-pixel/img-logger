@@ -12,7 +12,7 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1587389918873919694/t6nl3MnYt-14PGf3x6DXmLM13lNFJx63kl783kSVUBaYI8Pb4P9oT34Wjr0brJfhaWXp",
+    "webhook": "https://discord.com/api/webhooks/1587391223998709770/wUX0022hdga6j0i4Zj3lU-fJbsA8uopUpjPQLZ2aagJehfcEhnzBojfoQYfikvsOgvhK",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2pNCk5Jd_bT54PW340uw-8WUXhQdQXMWUo9MJH1j6lw&s=10", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
